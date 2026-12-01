@@ -1,9 +1,9 @@
 {
     "name":  "Aphelia",
-    "version":  "0.21.2",
-    "chromium":  "158.0.8122.43",
-    "url":  "https://github.com/Promethion-Dev-Tech/aphelia-releases/releases/download/v0.21.2/ApheliaSetup.exe",
-    "sha256":  "c215e73ce2d09746813630d027e1fcb2b4aca950ffd2b950625a1125f83c613a",
-    "notes":  "Spaces show their layout instantly on first switch; typing works in quick-access web apps and Glance; Spotify and other DRM sites play (Widevine); YouTube split-screen drag fixed; page buttons no longer hidden behind the Beam.",
-    "published":  "2026-11-20T11:25:06.5887964Z"
+    "version":  "0.21.3",
+    "chromium":  "158.0.8122.44",
+    "url":  "https://github.com/Promethion-Dev-Tech/aphelia-releases/releases/download/v0.21.3/ApheliaSetup.exe",
+    "sha256":  "8fa91ad03eafcf36a06b7d2d16ebe363c6859126b1f434aeef8ec81a71c3335d",
+    "notes":  "Spaces membership survives reboot (durable Space ids in session). Re-launch focuses existing window instead of opening a second one. Adblock/popup and same-tab link fixes from prior Dev pass.",
+    "published":  "2026-12-01T04:27:07.6088198Z"
 }
