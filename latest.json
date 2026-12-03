@@ -1,9 +1,9 @@
 {
     "name":  "Aphelia",
-    "version":  "0.21.4",
-    "chromium":  "158.0.8122.46",
-    "url":  "https://github.com/Promethion-Dev-Tech/aphelia-releases/releases/download/v0.21.4/ApheliaSetup.exe",
-    "sha256":  "807e427646cd8d602f43c92cd08763a88a65892d8f09f6a4c5b054e01ee0b284",
-    "notes":  "Stronger adblock: block blank/about:blank/javascript popup tabs (7movies-style). Stop silent updates from recreating a deleted Aphelia desktop shortcut.",
-    "published":  "2026-12-01T07:53:13.2024604Z"
+    "version":  "0.21.5",
+    "chromium":  "158.0.8122.47",
+    "url":  "https://github.com/Promethion-Dev-Tech/aphelia-releases/releases/download/v0.21.5/ApheliaSetup.exe",
+    "sha256":  "30bdabe6a158c4fee5209ed5a62a2851972cea3ed3121b3a4381e66710fe2f16",
+    "notes":  "Stronger ad blocking prevents advertising redirects, blank tabs, and extension-promotion overlays while preserving the page. VPN startup failures now stay blocked, Tor is isolated per profile, previous settings are restored when disabled, and connection status stays current. Ctrl+click opens Peek; Open in new tab or Ctrl+Enter preserves the preview, and Escape closes it. VPN protection applies to browser traffic through Tor; local-network and explicitly excluded sites connect directly.",
+    "published":  "2026-12-03T23:49:52.4984122Z"
 }
