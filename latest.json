@@ -1,9 +1,9 @@
 {
     "name":  "Aphelia",
-    "version":  "0.21.5",
-    "chromium":  "158.0.8122.47",
-    "url":  "https://github.com/Promethion-Dev-Tech/aphelia-releases/releases/download/v0.21.5/ApheliaSetup.exe",
-    "sha256":  "30bdabe6a158c4fee5209ed5a62a2851972cea3ed3121b3a4381e66710fe2f16",
-    "notes":  "Stronger ad blocking prevents advertising redirects, blank tabs, and extension-promotion overlays while preserving the page. VPN startup failures now stay blocked, Tor is isolated per profile, previous settings are restored when disabled, and connection status stays current. Ctrl+click opens Peek; Open in new tab or Ctrl+Enter preserves the preview, and Escape closes it. VPN protection applies to browser traffic through Tor; local-network and explicitly excluded sites connect directly.",
-    "published":  "2026-12-03T23:49:52.4984122Z"
+    "version":  "0.21.6",
+    "chromium":  "158.0.8122.48",
+    "url":  "https://github.com/Promethion-Dev-Tech/aphelia-releases/releases/download/v0.21.6/ApheliaSetup.exe",
+    "sha256":  "fd52cb7deb868b9ad925c16f02c7d9cffb9b2f4f9e45bbf03b8ba13a399fd136",
+    "notes":  "Fix desktop shortcuts reappearing after updates or repairs. Desktop shortcut creation is now opt-in, update and repair preferences are preserved, and setup no longer restores deleted desktop shortcuts during migration.",
+    "published":  "2026-12-04T17:10:13.5870911Z"
 }
