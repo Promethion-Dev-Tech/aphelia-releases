@@ -1,9 +1,9 @@
 {
     "name":  "Aphelia",
-    "version":  "0.21.6",
-    "chromium":  "158.0.8122.48",
-    "url":  "https://github.com/Promethion-Dev-Tech/aphelia-releases/releases/download/v0.21.6/ApheliaSetup.exe",
-    "sha256":  "fd52cb7deb868b9ad925c16f02c7d9cffb9b2f4f9e45bbf03b8ba13a399fd136",
-    "notes":  "Fix desktop shortcuts reappearing after updates or repairs. Desktop shortcut creation is now opt-in, update and repair preferences are preserved, and setup no longer restores deleted desktop shortcuts during migration.",
-    "published":  "2026-12-04T17:10:13.5870911Z"
+    "version":  "0.21.7",
+    "chromium":  "158.0.8122.49",
+    "url":  "https://github.com/Promethion-Dev-Tech/aphelia-releases/releases/download/v0.21.7/ApheliaSetup.exe",
+    "sha256":  "34013aa5df3533a9ce138e8d5a26b211806df295b9424431b060d2a254d480ab",
+    "notes":  "Add Containers within Spaces with separate website sessions and selected saved logins. Shift+Click opens Peek; Ctrl+Click opens a new tab.",
+    "published":  "2026-12-06T05:25:48.5470815Z"
 }
