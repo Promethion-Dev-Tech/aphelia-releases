@@ -8,13 +8,13 @@
     "published": "2026-12-06T05:25:48.5470815Z",
     "mac": {
         "arm64": {
-            "version": "0.21.7",
-            "url": "https://github.com/Promethion-Dev-Tech/aphelia-releases/releases/download/mac-v0.21.7/Aphelia-0.21.7-arm64.dmg",
-            "sha256": "87b4928a74f195e60e8baa5af8920876c53ab88cd8232a50905ac1ff32393949",
+            "version": "0.21.12",
+            "url": "https://github.com/Promethion-Dev-Tech/aphelia-releases/releases/download/mac-v0.21.12/Aphelia-0.21.12-arm64.dmg",
+            "sha256": "7e68503da3882d47b4174f189e46f76067b6fb9e197c16bd5f80785d60e5f322",
             "chromium": "158.0.8122.43",
             "minimum_macos": "13.0",
-            "notes": "The first Aphelia for Mac (Apple silicon): Containers and Shift-click Peek, as in Aphelia 0.21.7 for Windows. Signed and notarized; it keeps itself up to date.",
-            "published": "2026-12-07T03:47:10.977160+00:00"
+            "notes": "Lumen multi-chat and skills, app connectors and Live Folders, Boosts, Notes, Easels, redesigned Settings, simpler address bar, and setup/sync improvements since 0.21.7. Includes the Horizon tutorial readability fix from beta 0.21.12.",
+            "published": "2026-12-09T23:48:39.515048+00:00"
         }
     }
 }
