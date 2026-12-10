@@ -8,13 +8,13 @@
     "published": "2026-12-06T05:25:48.5470815Z",
     "mac": {
         "arm64": {
-            "version": "0.21.12",
-            "url": "https://github.com/Promethion-Dev-Tech/aphelia-releases/releases/download/mac-v0.21.12/Aphelia-0.21.12-arm64.dmg",
-            "sha256": "7e68503da3882d47b4174f189e46f76067b6fb9e197c16bd5f80785d60e5f322",
+            "version": "0.21.13",
+            "url": "https://github.com/Promethion-Dev-Tech/aphelia-releases/releases/download/mac-v0.21.13/Aphelia-0.21.13-arm64.dmg",
+            "sha256": "e078f5d0449722d9f7b29770e0d58ac9c0d7808a8dbce57602394f4ea67a33a2",
             "chromium": "158.0.8122.43",
             "minimum_macos": "13.0",
-            "notes": "Lumen multi-chat and skills, app connectors and Live Folders, Boosts, Notes, Easels, redesigned Settings, simpler address bar, and setup/sync improvements since 0.21.7. Includes the Horizon tutorial readability fix from beta 0.21.12.",
-            "published": "2026-12-09T23:49:51.889203+00:00"
+            "notes": "Lumen multi-chat and skills, app connectors and Live Folders, Boosts, Notes, Easels, redesigned Settings, simpler address bar, and setup/sync improvements since 0.21.7. Production follow-up to beta 0.21.12.",
+            "published": "2026-12-10T00:11:57.119202+00:00"
         }
     }
 }
